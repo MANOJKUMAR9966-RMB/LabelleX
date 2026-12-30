@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pyc
+.env
+node_modules/
+customer_app/build/
+customer_app/.dart_tool/
+customer_app/windows/flutter/ephemeral/
+customer_app/linux/flutter/ephemeral/
+customer_app/ios/Flutter/ephemeral/
+*.zip

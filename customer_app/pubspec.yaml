@@ -1,0 +1,47 @@
+name: customer_app
+
+description: "Metrify - Intelligent Packaged Commodity Compliance Platform"
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.13.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  web: ^1.1.1
+
+  cupertino_icons: ^1.0.8
+  image_picker: ^1.2.3
+  mobile_scanner: ^7.4.0
+  flutter_paddle_ocr: ^0.0.2
+  camera: ^0.12.1
+  qr_code_dart_decoder: ^0.3.0
+
+  archive: ^4.2.0
+  http: ^1.6.0
+  path_provider: ^2.1.6
+
+  google_mlkit_text_recognition: ^0.17.1
+
+  tflite_flutter: ^0.12.1
+
+  shared_preferences: ^2.5.5
+  google_mlkit_barcode_scanning: ^0.16.1
+  google_generative_ai: ^0.4.7
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/ml/
